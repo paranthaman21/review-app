@@ -1,0 +1,10 @@
+/* Write your code here */
+.user-dp{
+    width: 100px;
+    height: 100px;
+}
+
+.rigth-arrow, .left-arrow {
+    width: 20px;
+    height: 20px;
+}
